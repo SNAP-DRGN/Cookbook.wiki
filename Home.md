@@ -1,4 +1,4 @@
-The SNAP:DRGN cookbook includes guidelines of two classes:
+The SNAP:DRGN cookbook includes guidelines of two kinds:
 
 1. General recommendations for making digital publications of historical person-data or prosopography interoperable, including the use of stable, dereferenceable URIs, open standards, linking to other datasets, among other things.
 1. A proposal for the use of RDF and a working ontology for expressing a minimalist subset of any given person-dataset or prosopography to maximise interoperability.

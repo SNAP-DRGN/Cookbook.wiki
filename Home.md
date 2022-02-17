@@ -26,3 +26,10 @@ SNAP takes inspiration from and is an active member of the [Pelagios Network](ht
 #### Optional components
 
 …
+
+## Further reading
+
+* Bodard G. 2021. “Linked Open Data for Ancient Names and People,” in _Linked Open Data for the Ancient Mediterranean: Structures, Practices, Prospects_ (edd. Bond, Dilley, Horne). _ISAW Papers_ 20 (2021). Available: http://dlib.nyu.edu/awdl/isaw/isaw-papers/20-4/
+* Bodard G., Cayless H., Depauw M., Isaksen L., Lawrence K.F., Rahtz S.† 2017. “Standards for Networking Ancient Person-data: Digital approaches to problems in prosopographical space.” _Digital Classics Online_ 3.2 (2017). Available: http://dx.doi.org/10.11588/dco.2017.0.37975
+* Lawrence K.F., Bodard G. 2015. "Prosopography is Greek for Facebook: The SNAP:DRGN Project." _Proceedings of the ACM Web Science Conference_ (New York: Association for Computing Machinery, 2015). DOI: http://dx.doi.org/10.1145/2786451.2786496 
+* Bodard G., Giovanetti F., Jean-Marie E., King E., Rublack A., Ying K. 2015. “Networking Ancient People - Engaging New Researchers.’ In ed. Andrew Prescott, _Big Data in The Arts and Humanities: Some Arts and Humanities Research Council Projects_ (University of Glasgow Press, 2015)

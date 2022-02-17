@@ -9,14 +9,20 @@ SNAP takes inspiration from and is an active member of the [Pelagios Network](ht
 
 ## Table of contents
 
-### Required components
+### “Scenario 1”: advice for digital publications of person-data
+
+* [General advice](General-advice)
+
+### “Scenario 2”: RDF interchange format for person-data
+
+#### Required components
 
 …
 
-### Recommended components
+#### Recommended components
 
 …
 
-### Optional components
+#### Optional components
 
 …

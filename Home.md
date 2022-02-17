@@ -9,7 +9,7 @@ SNAP takes inspiration from and is an active member of the [Pelagios Network](ht
 
 ## Table of contents
 
-### “Scenario 1”: advice for digital publications of person-data
+### “Scenario 1”: advice for digital publications of person-data
 
 * [General advice](General-advice)
 

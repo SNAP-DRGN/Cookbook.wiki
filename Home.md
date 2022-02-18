@@ -15,6 +15,8 @@ SNAP takes inspiration from and is an active member of the [Pelagios Network](ht
 
 ### “Scenario 2”: RDF interchange format for person-data
 
+* [Namespace prefixes used in this cookbook](RDF-Namespaces)
+
 #### Required components
 
 1. [URI](RDF-1-URI)

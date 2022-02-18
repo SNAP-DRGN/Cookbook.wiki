@@ -17,15 +17,26 @@ SNAP takes inspiration from and is an active member of the [Pelagios Network](ht
 
 #### Required components
 
-…
+1. [URI](RDF-1-URI)
+2. [Type](RDF-2-Type)
+3. [“Human-readable” citation](RDF-3-Citation)
+4. [Publisher and collection](RDF-4-Collection)
 
 #### Recommended components
 
-…
+5. [Name·s](RDF-5-Names)
+6. [Attestation and citations](RDF-6-Attestation)
+7. [Other identifiers](RDF-7-Other-identifiers)
 
 #### Optional components
 
-…
+8. [Disambiguators](RDF-8-Disambiguator):
+   1. [Associated place](RDF-8.1-Place)
+   1. [Associated data](RDF-8.2-Date)
+   1. [Occupation or titles](RDF-8.3-Titles)
+   1. [Associated event](RDF-8.4-Event)
+9. [Gender](RDF-9-Gender)
+10. [Relationships](RDF-10-Relationships)
 
 ## Further reading
 

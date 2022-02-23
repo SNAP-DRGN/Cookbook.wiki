@@ -18,8 +18,7 @@ You may also link to a name entity which has more information, e.g. on normalize
 
 ~~~~
 <http://www.lgpn.ox.ac.uk/id/V5a-35652#this>
-  	foaf:name "Ἀπολλώνιος"@grc , "Apollwnios"@grc-Latn ,
-        	"Apollonius"@en , "ابولونيوس"@ar
+  	foaf:name "Ἀπολλώνιος"@grc , "Apollwnios"@grc-Latn , "Apollonius"@en , "ابولونيوس"@ar
   	lawd:hasName <http://www.lgpn.ox.ac.uk/nym/nApollw1nios> .
  
 <http://www.trismegistos.org/person/181#this>
@@ -32,17 +31,15 @@ If you have other tables, i.e. of personal names, these may also be encoded in S
 ~~~~
 <http://www.lgpn.ox.ac.uk/nym/nSuntu1ch>
   	rdf:type lawd:PersonalName ;
-  	lawd:primaryForm "Συντύχη"@grc ,
-        	"Suntuch"@grc-Latn .
+  	lawd:primaryForm "Συντύχη"@grc , "Suntuch"@grc-Latn .
  
 <http://www.paregorios.org/resources/roman-elites/names/pir2/a-0653>
   	rdf:type lawd:PersonalName ;
-  	lawd:primaryForm "APPIVS ANNIVS GALLVS"@lat .
+  	lawd:primaryForm "APPIVS ANNIVS GALLVS"@la .
  
 <http://www.trismegistos.org/name/860#this>
   	rdf:type lawd:PersonalName ;
-  	lawd:primaryForm "Πετεαρσεμθευς"@grc ,
-        	"Peteharsomtous"@en .
+  	lawd:primaryForm "Πετεαρσεμθευς"@grc , "Peteharsomtous"@en .
 ~~~~
 
 Names can have primary and variant forms, and can, like Persons, have Attestations:

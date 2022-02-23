@@ -10,7 +10,7 @@ Or, if you cannot distinguish between the above categories, use the catch-all:
 
 * lawd:Agent
 
-When exporting your prosopographical dataset to the SNAP RDF format, you should use whichever of these classes best define the people in your database. Most of these will presumably be people; you may also have groups, families and corporate bodies distinguished, or you may have deities so defined. If you are unable reliably to distinguish between these types in your data, or if you have types that do not fit under any of these four headings, you should use the super-class lawd:Agent encode such persons. (See further [SNAP post [2014]](http://snapdrgn.net/archives/302).)
+When exporting your prosopographical dataset to the SNAP RDF format, you should use whichever of these classes best define the people in your database. Most of these will presumably be people; you may also have groups, families and corporate bodies distinguished, or you may have deities so defined. If you are unable reliably to distinguish between these types in your data, or if you have types that do not fit under any of these four headings, you should use the super-class lawd:Agent encode such persons. (See further [Cayless in SNAP blog 2014-10-10](https://snapdrgn.net/archives/302.html).)
 
 ### Code examples
 ~~~~

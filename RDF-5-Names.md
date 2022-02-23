@@ -16,8 +16,6 @@ It is recommended you provide a human-readable and searchable name string as a `
 
 You may also link to a name entity which has more information, e.g. on normalized/declined forms and other name variants, using the `lawd:hasName` property.
 
-### Examples
-
 ~~~~
 <http://www.lgpn.ox.ac.uk/id/V5a-35652#this>
   	foaf:name "Ἀπολλώνιος"@grc , "Apollwnios"@grc-Latn ,

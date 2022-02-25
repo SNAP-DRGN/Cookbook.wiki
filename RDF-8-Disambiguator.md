@@ -5,7 +5,7 @@ Disambiguators in SNAP terms are pieces of information (such as home, floruit, t
 SNAP recommends four specific subcategories of Disabiguator:
 
    1. [Associated place](RDF-8.1-Place)
-   1. [Associated data](RDF-8.2-Date)
+   1. [Associated date](RDF-8.2-Date)
    1. [Occupation or titles](RDF-8.3-Titles)
    1. [Associated event](RDF-8.4-Event)
 

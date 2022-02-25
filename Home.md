@@ -54,6 +54,25 @@ SNAP takes inspiration from and is an active member of the [Pelagios Network](ht
 
 * We recommend the use of the [Web Annotation Format](https://www.w3.org/TR/annotation-model/) for annotating person references in digital texts with person URIs, along the lines of the usage recommended by the [Pelagios Network](https://pelagios.org/) and the [Recogito](https://recogito.pelagios.org/) tool for place annotations.
 
+## Authors
+
+#### 2014–15 Team
+
+* Gabriel Bodard (University of London)
+* Hugh Cayless (Duke University)
+* Mark Depauw (KU Leuven)
+* Leif Isaksen (University of Exeter)
+* K. Faith Lawrence (The National Archives)
+* Sebastian Rahtz (Oxford University)
+
+#### Other contributors
+
+* Tom Gheldof (KU Leuven)
+* Greta Hawes (Australian National University)
+* Richard Light (Free UK Genealogy)
+* R. Scott Smith (University of New Hampshire)
+* Rada Varga (Babeș-Bolyai University, Cluj-Napoca)
+
 ## Further reading
 
 * Bodard G. 2021. “Linked Open Data for Ancient Names and People,” in _Linked Open Data for the Ancient Mediterranean: Structures, Practices, Prospects_ (edd. Bond, Dilley, Horne). _ISAW Papers_ 20 (2021). Available: http://dlib.nyu.edu/awdl/isaw/isaw-papers/20-4/

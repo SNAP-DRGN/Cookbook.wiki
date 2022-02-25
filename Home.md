@@ -48,7 +48,7 @@ SNAP takes inspiration from and is an active member of the [Pelagios Network](ht
 
 ### “Scenario 4”: Scholarly annotation of person-records
 
-* _to be added at a future stage of work_
+* _perhaps to be added at a future stage of work_
 
 ### “Scenario 5”: Annotating your text with a SNAP URI
 

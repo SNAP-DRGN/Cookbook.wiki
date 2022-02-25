@@ -40,6 +40,20 @@ SNAP takes inspiration from and is an active member of the [Pelagios Network](ht
 9. [Gender](RDF-9-Gender)
 10. [Relationships](RDF-10-Relationships)
 
+### “Scenario 3”: Alignment between person-records
+
+1. See “7. [Other identifiers](RDF-7-Other-identifiers)” above.
+2. A recommendation similar to Pelagios' [Linked Places Format](https://github.com/LinkedPasts/linked-places-format) may be added at a future stage of work.
+3. Previous versions of the SNAP Cookbook recommended a solution that involved minting "SNAP URIs" for merged person records, but this is no longer part of the SNAP recommendations.
+
+### “Scenario 4”: Scholarly annotation of person-records
+
+* _to be added at a future stage of work_
+
+### “Scenario 5”: Annotating your text with a SNAP URI
+
+* We recommend the use of LOD annotations along the lines of Pelagios's [Linked Traces Format](https://github.com/LinkedPasts/linked-traces-format) for annotating person references in digital texts with person URIs.
+
 ## Further reading
 
 * Bodard G. 2021. “Linked Open Data for Ancient Names and People,” in _Linked Open Data for the Ancient Mediterranean: Structures, Practices, Prospects_ (edd. Bond, Dilley, Horne). _ISAW Papers_ 20 (2021). Available: http://dlib.nyu.edu/awdl/isaw/isaw-papers/20-4/

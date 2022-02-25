@@ -56,7 +56,8 @@ SNAP takes inspiration from and is an active member of the [Pelagios Network](ht
 
 ## Attribution
 
-The SNAP Cookbook is © [The Authors](Authors), 2014–2022. Published under a Creative Commons Attribution ([CC-BY](https://creativecommons.org/licenses/by/4.0/)) license. Please copy, redistribute, remix, transform, and build upon the material in any medium or format and for any purpose, even commercially, but don't forget to give credit to the authors.
+[<img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by.png" width="176" align="right" alt="CC-BY"/>](https://creativecommons.org/licenses/by/4.0/)
+The SNAP Cookbook is © [The Authors](Authors), 2014–2022. Published under a Creative Commons Attribution license. Please copy, redistribute, remix, transform, and build upon the material in any medium or format and for any purpose, even commercially, but don't forget to give credit to the authors.
 
 ## Further reading
 

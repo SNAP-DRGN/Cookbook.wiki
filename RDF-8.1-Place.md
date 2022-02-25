@@ -1,4 +1,4 @@
-## 8.a Associated place (optional)
+## 8.a Associated place (optional)
 
 You may have several places of different kinds associated with a person, recorded in your RDF as attributes or associated with events. SNAP is only concerned with a place association that might help to identify a person, which we ask that you record as follows:
 

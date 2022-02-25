@@ -1,4 +1,4 @@
-## 8. Disambiguators (optional)
+## 8. Disambiguators (optional)
 
 Disambiguators in SNAP terms are pieces of information (such as home, floruit, titles, or other labels) which in addition to providing prosopographical details (that are generally beyond the scope of this interchange recommendation) that are essential to the disambiguation of a person from their homonyms, and as such may serve almost as part of the identifying nomenclature for the person. Examples include “Alexander of Aphrodisias”, “the fourth-century Dionysius”, “Plato the Dramatist”, “Apollonius of Rhodes”, “Hippomedon who took part in the attack on Thebes”, “Brutus the killer of Caesar”.
 

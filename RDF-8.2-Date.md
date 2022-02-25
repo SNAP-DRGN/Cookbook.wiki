@@ -11,7 +11,7 @@ Please express this date as an ISO 8601 date (`YYYY[-MM-DD]`) or time interval (
 
 <http://www.example.com/person/456>
         snap:associatedDate "0212-03-15/0270-12" .
-                /* (example of a person known to have been born on March 15th 212 CE,
+                /* (example of a person known to have been born on March 15th 212 CE
                 and to have died some time in December 270.) */
 
 <http://www.trismegistos.org/person/181>

@@ -34,7 +34,7 @@ SNAP takes inspiration from and is an active member of the [Pelagios Network](ht
 
 8. [Disambiguators](RDF-8-Disambiguator):
    1. [Associated place](RDF-8.1-Place)
-   1. [Associated data](RDF-8.2-Date)
+   1. [Associated date](RDF-8.2-Date)
    1. [Occupation or titles](RDF-8.3-Titles)
    1. [Associated event](RDF-8.4-Event)
 9. [Gender](RDF-9-Gender)

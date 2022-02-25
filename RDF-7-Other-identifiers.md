@@ -5,5 +5,6 @@ If your database links to one or more external identifiers from other resources 
 ~~~~
 <http://www.example.com/person/1234#this>
         skos:exactMatch <http://viaf.org/viaf/18013086> ,
-                <https://www.wikidata.org/wiki/Q1405> , <https://pir.bbaw.de/id/7396> .
+                <https://www.wikidata.org/wiki/Q1405> ,
+                <https://pir.bbaw.de/id/7396> .
 ~~~~

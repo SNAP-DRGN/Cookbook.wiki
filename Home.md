@@ -52,7 +52,7 @@ SNAP takes inspiration from and is an active member of the [Pelagios Network](ht
 
 ### “Scenario 5”: Annotating your text with a SNAP URI
 
-* We recommend the use of LOD annotations along the lines of Pelagios's [Linked Traces Format](https://github.com/LinkedPasts/linked-traces-format) for annotating person references in digital texts with person URIs.
+* We recommend the use of the [Web Annotation Format](https://www.w3.org/TR/annotation-model/) for annotating person references in digital texts with person URIs, along the lines of the usage recommended by the [Pelagios Network](https://pelagios.org/) and the [Recogito](https://recogito.pelagios.org/) tool for place annotations.
 
 ## Further reading
 

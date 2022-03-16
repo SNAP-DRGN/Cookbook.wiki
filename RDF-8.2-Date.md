@@ -21,7 +21,7 @@ Please express this date as an ISO 8601 date (`YYYY[-MM-DD]`) or time interval (
         snap:associatedDate "0183/0183" .
                 /* (example of a person whose sole or primary attestation is in a text
                 or regarding an event dated to precisely 183 CE, at the time of which
-                their age was not known.) */
+                their age was presumably not known.) */
 ~~~~
 
 #### Note

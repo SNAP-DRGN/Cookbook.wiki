@@ -43,7 +43,7 @@ SNAP takes inspiration from and is an active member of the [Pelagios Network](ht
 ### “Scenario 3”: Alignment between person-records
 
 1. See “7. [Other identifiers](RDF-7-Other-identifiers)” above.
-2. A recommendation similar to Pelagios' [Linked Places Format](https://github.com/LinkedPasts/linked-places-format) may be added at a future stage of work.
+2. A recommendation similar to Pelagios' [Linked Places format](https://github.com/LinkedPasts/linked-places-format) may be added at a future stage of work.
 3. Previous versions of the SNAP Cookbook recommended a solution that involved minting "SNAP URIs" for merged person records, but this is no longer part of the SNAP recommendations.
 
 ### “Scenario 4”: Scholarly annotation of person-records
@@ -52,7 +52,7 @@ SNAP takes inspiration from and is an active member of the [Pelagios Network](ht
 
 ### “Scenario 5”: Annotating your text with a SNAP URI
 
-* We recommend the use of the [Web Annotation Format](https://www.w3.org/TR/annotation-model/) for annotating person references in digital texts with person URIs, along the lines of the usage recommended by the [Pelagios Network](https://pelagios.org/) and the [Recogito](https://recogito.pelagios.org/) tool for place annotations.
+* We recommend the use of the [Web Annotation format](https://www.w3.org/TR/annotation-model/) for annotating person references in digital texts with person URIs, along the lines of the usage recommended by the [Pelagios Network](https://pelagios.org/) and the [Recogito](https://recogito.pelagios.org/) tool for place annotations.
 
 ## Attribution
 

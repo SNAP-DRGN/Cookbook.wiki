@@ -44,7 +44,7 @@ SNAP takes inspiration from and is an active member of the [Pelagios Network](ht
 
 1. See “7. [Other identifiers](RDF-7-Other-identifiers)” above.
 2. A recommendation similar to Pelagios' [Linked Places format](https://github.com/LinkedPasts/linked-places-format) may be added at a future stage of work.
-3. Previous versions of the SNAP Cookbook recommended a solution that involved minting "SNAP URIs" for merged person records, but this is no longer part of the SNAP recommendations.
+3. Previous versions of the SNAP Cookbook recommended a solution that involved minting "SNAP URIs" for merged person records, but this is no longer part of the SNAP recommendations. A bespoke registry (along the lines of the [Pelagios Registry](https://pelagios.org/activities/registry/) recommendations; or the [Connecting Late Antiquities](https://wiki.digitalclassicist.org/Connecting_Late_Antiquities) project) might choose to mint such URIs for some subset of compliant projects’ data, or find another way to control data from a central silo, but this would not be the purview of SNAP per se.
 
 ### “Scenario 4”: Scholarly annotation of person-records
 

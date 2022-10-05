@@ -1,6 +1,6 @@
 ## 8.c Occupation/Title
 
-You may have one or several occupations or titles, describing the everyday activity of a person or some kind of honour bestowed on him or her. Again SNAP is only concerned with occupations or titles that might help to identify a person, which we ask that you record as follows:
+Your data may record one or several offices, occupations, dignities or other titles, describing the everyday activity of a person or some kind of honour bestowed on them. Again SNAP is principally concerned with occupations or titles that might help to identify a person (e.g. disambiguating between Plato philosophus and Plato comicus), which we ask that you encode as follows:
 
 ~~~~
 <http://db.pbw.kcl.ac.uk/pbw2011/entity/person/107658>

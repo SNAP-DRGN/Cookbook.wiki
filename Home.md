@@ -38,7 +38,7 @@ SNAP takes inspiration from and is an active member of the [Pelagios Network](ht
    1. [Occupation or titles](RDF-8.3-Titles)
    1. [Associated event](RDF-8.4-Event)
 9. [Gender](RDF-9-Gender)
-10. [Relationships](RDF-10-Relationships)
+10. [Relationship·s](RDF-10-Relationships)
 
 ### “Scenario 3”: Alignment between person-records
 

@@ -1,4 +1,4 @@
-## 10. Relationship(s) (optional)
+## 10. Relationship·s (optional)
 
 Familial relationships and similar bonds that are part of the identity of a person may be expressed by means of the `snap:hasBond` property, pointing to a generated identifier for each relationship. The relationships are then defined by means of (1) one or more classes (e.g. “`FatherOf`”, “`WifeOf`”, “`AdoptedFamilyRelationship`”)(n1); (2) a target with the property `snap:bondWith`, indicating the person with whom this relationship is held.
 

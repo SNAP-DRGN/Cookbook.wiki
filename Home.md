@@ -1,7 +1,7 @@
 The SNAP:DRGN cookbook includes guidelines of two kinds:
 
 1. General recommendations for making digital publications of historical person-data or prosopography interoperable, including the use of stable, dereferenceable URIs, open standards, linking to other datasets, among other things.
-1. A proposal for the use of RDF and a working ontology for expressing a minimalist subset of any given person-dataset or prosopography to maximise interoperability.
+2. A proposal for the use of RDF and a working ontology for expressing a minimalist subset of any given person-dataset or prosopography to maximise interoperability.
 
 Together these are intended to enable the alignment of datasets collecting historical persons and the annotation of person references in digital editions and other sources to disambiguated authorities of person records. (For example, a scholar might create "merge" or co-reference statements about two person-datasets, neither of which she was responsible for. You might annotate your texts with person URIs without having any role in creating or encoding the prosopography to which you are referencing.)
 
@@ -57,7 +57,9 @@ SNAP takes inspiration from and is an active member of the [Pelagios Network](ht
 ## Attribution
 
 [<img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by.png" width="176" align="right" alt="CC-BY"/>](https://creativecommons.org/licenses/by/4.0/)
-The SNAP Cookbook is © [The Authors](Authors), 2014–2022. Published under a Creative Commons Attribution license. Please copy, redistribute, remix, transform, and build upon the material in any medium or format and for any purpose, including commercially, but don't forget to give credit to the authors.
+The SNAP Cookbook is © [The Authors](Authors), 2014–2024. The original SNAP Project is described under [Project history](Project-history).
+
+Published under a Creative Commons Attribution license. Please copy, redistribute, remix, transform, and build upon the material in any medium or format and for any purpose, including commercially, but don't forget to give credit to the authors.
 
 ## Further reading
 

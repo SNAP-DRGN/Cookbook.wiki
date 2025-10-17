@@ -11,7 +11,7 @@ SNAP recommends four specific subcategories of Disabiguator:
 
 ### General Disambiguators
 
-If you have general disambiguation terms that either do not fit into the three above categories, or between which you cannot programmatically divide in a large dataset, you may use the superclass property, `snap:disambiguator`.
+If you have general disambiguation terms that either do not fit into the four above categories, or between which you cannot programmatically divide in a large dataset, you may use the superclass property, `snap:disambiguator`.
 
 ~~~~
 <http://data.perseus.org/catalog/urn:cts:greekLit:tlg2627>

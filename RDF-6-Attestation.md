@@ -47,7 +47,7 @@ lawd:represents <http://papyri.info/ddbdp/bgu;1;100> .
         lawd:represents <http://papyri.info/ddbdp/bgu;3;994> .
 ~~~~
 
-### 6.b Name Attestation
+### 6.b Name Attestation
 
 If you separately record the attestation of the name, either as a bibliographic citation, a link to a bibliographic reference, or a link to the primary text itself, please encode this attestation as follows:
 
